@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preserving a Career's Mathematics: The Gardner Project · VeriQAI</title>
+<meta name="description" content="How VeriQAI used AI, with every equation traced to its printed source, to help Prof. William A. Gardner turn his published work into a stand-alone tutorial.">
+<link rel="icon" href="favicon.png">
+<style>
+:root{--ink:#16202b;--muted:#54606b;--bg:#fff;--panel:#f6f8fa;--rule:#e2e8ee;--accent:#0b5cad;--accent-ink:#08386b;--maxw:46rem}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.65;font-size:17px}
+a{color:var(--accent)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+header.site{border-bottom:1px solid var(--rule)}
+header.site .wrap{max-width:64rem;display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.25rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.brand .mark{height:2.4rem;width:auto;display:block}
+.brand-text{font-weight:800;font-size:1.15rem;color:var(--ink);line-height:1.12}
+.brand-text span{color:var(--accent)}
+.brand-text small{display:block;font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.headlink{font-weight:700;text-decoration:none;color:var(--accent)}
+.kicker{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent-ink);font-weight:700;margin:2.6rem 0 .5rem}
+h1{font-size:2.1rem;line-height:1.15;letter-spacing:-.02em;margin:.2rem 0 .6rem}
+.sub{color:var(--muted);font-size:.95rem;margin:0 0 1.5rem}
+h2{font-size:1.3rem;margin:2rem 0 .6rem}
+.br{font-family:"DejaVu Sans",Segoe UI,sans-serif}
+.box{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:1rem 1.2rem;margin:1.2rem 0}
+.box p{margin:.2rem 0}
+ul{padding-left:1.2rem}li{margin:.3rem 0}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:.75rem 1.2rem;border-radius:9px;margin:.6rem 0 0}
+.cta:hover{background:var(--accent-ink)}
+footer.site{border-top:1px solid var(--rule);color:var(--muted);font-size:.88rem;padding:1.6rem 0 3rem;margin-top:2.5rem}
+@media(max-width:640px){h1{font-size:1.65rem}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img class="mark" src="veriqai-mark.png" alt="VeriQAI logo" width="137" height="120">
+      <div class="brand-text">Veri<span>QAI</span><small>Accessible STEM, proven</small></div>
+    </a>
+    <a class="headlink" href="mailto:andre@veriqai.ai">Work with us</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker">Client story</p>
+  <h1>Preserving a career's mathematics: the Gardner project</h1>
+  <p class="sub">Shared with the consent of the Gardner estate and Prof. Antonio Napolitano.</p>
+
+  <h2>The client</h2>
+  <p>Prof. William A. (Bill) Gardner, Professor Emeritus and a pioneer of cyclostationary signal processing, wanted help putting AI to work on his writing on Fraction-of-Time (FOT) probability. He and VeriQAI's founder, André Knoesen, had been colleagues for many years. In July 2026, after a colleague mentioned André's AI work to him, Bill wrote to André. André replied that evening with a sample drawn from Bill's own published papers, and within hours Bill asked for a contract.</p>
+  <p>Bill set the scope: a stand-alone tutorial drawn from his own writings. Prof. Antonio Napolitano (University of Naples Parthenope), his long-time collaborator, supplied the outline and reviewed the draft as the subject expert, strictly following Bill's book and papers. VeriQAI built and ran the machinery.</p>
+
+  <h2>The hard part: getting the mathematics right</h2>
+  <p>The tutorial would cite Bill's equations by number, so a single mis-transcribed equation would become an error in a document carrying his name. His 1987 book (about 570 pages) and two key papers existed only as scans, and where text could be extracted, the equations came out garbled.</p>
+  <p>AI can read page images, but its mistakes look like valid mathematics. In a small test, a lighter model quietly replaced the central symbol of Bill's theory, the time-average brackets <span class="br">⟨ ⟩</span>, with ordinary braces. The output looked clean, and the meaning had changed. Only comparison with the printed page caught it.</p>
+  <p>So the work used the most capable model throughout, with an automatic checker for this kind of substitution. When checking caught the model inventing content on one page, that content was removed and replaced from the source, and the rule was tightened: if the model cannot read a page of mathematics cleanly, it is not allowed to fill it in.</p>
+
+  <h2>The result</h2>
+  <p>A complete draft of a stand-alone tutorial, about 17,300 words with worked examples, exercises and solutions, drawn from over 900 pages of Bill's book and papers plus his website.</p>
+  <ul>
+    <li>Each of its 65 numbered equations traced to the printed page it came from.</li>
+    <li>AI-assisted review passes, checked by VeriQAI, then Prof. Napolitano's expert review, with every annotation implemented and checked.</li>
+    <li>Delivered as typeset PDF and LaTeX source, with a private web viewer for review.</li>
+  </ul>
+  <p>Bill died in July 2026, before the work was complete. The draft passed to Prof. Napolitano, who has since edited it himself, correcting formulas and content. In the parts he inspected, he found the web versions correct and the formula transcription generally accurate; the formula problem he named was missing boldface on some symbols. That is the intended division of labour: the machinery makes the expert's work faster, and the expert remains the final check.</p>
+
+  <h2>What a client gets</h2>
+  <ul>
+    <li>Their own mathematics, transcribed and checked, not just plausible-looking.</li>
+    <li>Every equation traced to its source.</li>
+    <li>The author sets the direction and owns the content; VeriQAI runs the machinery.</li>
+    <li>Their material kept with a single AI provider.</li>
+  </ul>
+
+  <div class="box">
+    <p><b>The service in one line:</b> AI-assisted preservation and authoring of expert technical work, with the author kept in charge and every equation traced to its source.</p>
+    <p><b>First step:</b> send one chapter, and VeriQAI will return a checked sample.</p>
+    <a class="cta" href="mailto:andre@veriqai.ai?subject=A%20chapter%20to%20try">Send a chapter &rarr;</a>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><a href="./">VeriQAI home</a> · <a href="mailto:andre@veriqai.ai">andre@veriqai.ai</a></p>
+    <p>VeriQAI is a solo practice; we agree turnaround per project. VeriQAI does not guarantee, warrant, or certify legal compliance.</p>
+  </div>
+</footer>
+</body>
+</html>
